@@ -293,7 +293,7 @@ fn status_bar(state: &mut EditorState, ui: &mut egui::Ui, settings: &Settings, p
             if state.marked.len() > 1 {
                 ui.label(muted(format!("{} rows selected", state.marked.len())));
             }
-            if state.query.is_active() && ui.small_button("Show all").clicked() {
+            if state.query.is_active() && ui.button("Show all").clicked() {
                 state.clear_query();
             }
             if let Some((r, c)) = state.selected_cell {
