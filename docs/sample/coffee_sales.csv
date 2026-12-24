@@ -1,0 +1,241 @@
+order,date,city,product,qty,unit_price,total,channel
+1001,2026-09-01,Makassar,Flores Bajawa 250g,6,98000,588000,Online
+1002,2026-09-01,Surabaya,Arabica Gayo 250g,4,95000,380000,Wholesale
+1003,2026-09-01,Jakarta,Arabica Gayo 250g,6,95000,570000,Online
+1004,2026-09-01,Jakarta,Cold Brew Bottle,2,38000,76000,Wholesale
+1005,2026-09-02,Jakarta,Cold Brew Bottle,1,38000,38000,Online
+1006,2026-09-02,Denpasar,Paper Filters,3,25000,75000,Wholesale
+1007,2026-09-02,Jakarta,Cold Brew Bottle,1,38000,38000,Wholesale
+1008,2026-09-02,Bandung,Gooseneck Kettle,1,385000,385000,Wholesale
+1009,2026-09-03,Makassar,Arabica Gayo 250g,3,95000,285000,Online
+1010,2026-09-04,Bandung,Arabica Gayo 250g,3,95000,285000,Store
+1011,2026-09-04,Denpasar,Arabica Gayo 250g,2,95000,190000,Online
+1012,2026-09-05,Denpasar,Drip Bag Box,1,72000,72000,Store
+1013,2026-09-06,Medan,Gooseneck Kettle,2,385000,770000,Store
+1014,2026-09-06,Makassar,Flores Bajawa 250g,1,98000,98000,Online
+1015,2026-09-07,Medan,Arabica Gayo 250g,3,95000,285000,Store
+1016,2026-09-08,Jakarta,Paper Filters,2,25000,50000,Online
+1017,2026-09-08,Bandung,Drip Bag Box,2,72000,144000,Store
+1018,2026-09-09,Jakarta,Cold Brew Bottle,1,38000,38000,Wholesale
+1019,2026-09-09,Surabaya,Drip Bag Box,4,72000,288000,Wholesale
+1020,2026-09-10,Medan,Flores Bajawa 250g,3,98000,294000,Online
+1021,2026-09-10,Medan,Gooseneck Kettle,1,385000,385000,Wholesale
+1022,2026-09-11,Makassar,Paper Filters,1,25000,25000,Store
+1023,2026-09-12,Medan,Paper Filters,3,25000,75000,Store
+1024,2026-09-13,Surabaya,Paper Filters,2,25000,50000,Online
+1025,2026-09-14,Jakarta,Cold Brew Bottle,2,38000,76000,Store
+1026,2026-09-14,Bandung,Arabica Gayo 250g,1,95000,95000,Wholesale
+1027,2026-09-14,Jakarta,Toraja Kalosi 250g,2,105000,210000,Online
+1028,2026-09-14,Bandung,Cold Brew Bottle,2,38000,76000,Store
+1029,2026-09-15,Medan,Gooseneck Kettle,3,385000,1155000,Store
+1030,2026-09-15,Bandung,Paper Filters,6,25000,150000,Online
+1031,2026-09-16,Bandung,Toraja Kalosi 250g,1,105000,105000,Online
+1032,2026-09-16,Surabaya,Cold Brew Bottle,4,38000,152000,Store
+1033,2026-09-17,Surabaya,Arabica Gayo 250g,1,95000,95000,Wholesale
+1034,2026-09-17,Makassar,Drip Bag Box,2,72000,144000,Wholesale
+1035,2026-09-18,Jakarta,Drip Bag Box,3,72000,216000,Store
+1036,2026-09-19,Denpasar,Gooseneck Kettle,4,385000,1540000,Store
+1037,2026-09-19,Medan,Cold Brew Bottle,2,38000,76000,Wholesale
+1038,2026-09-19,Bandung,Cold Brew Bottle,1,38000,38000,Store
+1039,2026-09-20,Jakarta,Toraja Kalosi 250g,1,105000,105000,Online
+1040,2026-09-21,Jakarta,Arabica Gayo 250g,3,95000,285000,Store
+1041,2026-09-21,Denpasar,Drip Bag Box,1,72000,72000,Store
+1042,2026-09-21,Denpasar,Toraja Kalosi 250g,3,105000,315000,Store
+1043,2026-09-21,Medan,Cold Brew Bottle,1,38000,38000,Store
+1044,2026-09-21,Jakarta,Cold Brew Bottle,2,38000,76000,Wholesale
+1045,2026-09-21,Makassar,Flores Bajawa 250g,4,98000,392000,Online
+1046,2026-09-22,Surabaya,Drip Bag Box,1,72000,72000,Online
+1047,2026-09-22,Denpasar,Paper Filters,2,25000,50000,Store
+1048,2026-09-23,Surabaya,Paper Filters,6,25000,150000,Wholesale
+1049,2026-09-23,Bandung,Flores Bajawa 250g,6,98000,588000,Wholesale
+1050,2026-09-23,Makassar,Drip Bag Box,4,72000,288000,Online
+1051,2026-09-23,Bandung,Drip Bag Box,4,72000,288000,Store
+1052,2026-09-23,Denpasar,Paper Filters,4,25000,100000,Store
+1053,2026-09-23,Surabaya,Flores Bajawa 250g,4,98000,392000,Store
+1054,2026-09-24,Surabaya,Flores Bajawa 250g,1,98000,98000,Store
+1055,2026-09-24,Surabaya,Gooseneck Kettle,6,385000,2310000,Online
+1056,2026-09-24,Bandung,Toraja Kalosi 250g,1,105000,105000,Store
+1057,2026-09-25,Jakarta,Toraja Kalosi 250g,2,105000,210000,Store
+1058,2026-09-26,Jakarta,Paper Filters,2,25000,50000,Wholesale
+1059,2026-09-27,Bandung,Arabica Gayo 250g,6,95000,570000,Store
+1060,2026-09-28,Surabaya,Toraja Kalosi 250g,2,105000,210000,Online
+1061,2026-09-29,Medan,Gooseneck Kettle,6,385000,2310000,Store
+1062,2026-09-29,Makassar,Cold Brew Bottle,4,38000,152000,Online
+1063,2026-09-29,Bandung,Toraja Kalosi 250g,12,105000,1260000,Wholesale
+1064,2026-09-29,Denpasar,Cold Brew Bottle,4,38000,152000,Wholesale
+1065,2026-09-29,Bandung,Cold Brew Bottle,3,38000,114000,Wholesale
+1066,2026-09-29,Makassar,Drip Bag Box,1,72000,72000,Wholesale
+1067,2026-09-29,Medan,Arabica Gayo 250g,2,95000,190000,Online
+1068,2026-09-29,Surabaya,Gooseneck Kettle,6,385000,2310000,Online
+1069,2026-09-30,Surabaya,Flores Bajawa 250g,2,98000,196000,Store
+1070,2026-09-30,Jakarta,Drip Bag Box,2,72000,144000,Wholesale
+1071,2026-10-01,Denpasar,Flores Bajawa 250g,6,98000,588000,Wholesale
+1072,2026-10-02,Bandung,Cold Brew Bottle,4,38000,152000,Wholesale
+1073,2026-10-02,Medan,Toraja Kalosi 250g,2,105000,210000,Online
+1074,2026-10-02,Bandung,Drip Bag Box,1,72000,72000,Online
+1075,2026-10-02,Denpasar,Cold Brew Bottle,3,38000,114000,Online
+1076,2026-10-03,Denpasar,Flores Bajawa 250g,3,98000,294000,Store
+1077,2026-10-04,Jakarta,Gooseneck Kettle,4,385000,1540000,Online
+1078,2026-10-04,Denpasar,Toraja Kalosi 250g,1,105000,105000,Store
+1079,2026-10-04,Medan,Drip Bag Box,1,72000,72000,Store
+1080,2026-10-05,Denpasar,Drip Bag Box,12,72000,864000,Online
+1081,2026-10-06,Denpasar,Paper Filters,1,25000,25000,Store
+1082,2026-10-07,Denpasar,Drip Bag Box,6,72000,432000,Store
+1083,2026-10-07,Medan,Drip Bag Box,6,72000,432000,Online
+1084,2026-10-07,Surabaya,Cold Brew Bottle,1,38000,38000,Online
+1085,2026-10-07,Bandung,Paper Filters,1,25000,25000,Wholesale
+1086,2026-10-07,Makassar,Flores Bajawa 250g,4,98000,392000,Wholesale
+1087,2026-10-07,Bandung,Paper Filters,2,25000,50000,Store
+1088,2026-10-07,Medan,Toraja Kalosi 250g,4,105000,420000,Store
+1089,2026-10-07,Bandung,Toraja Kalosi 250g,12,105000,1260000,Wholesale
+1090,2026-10-07,Surabaya,Cold Brew Bottle,12,38000,456000,Store
+1091,2026-10-07,Makassar,Toraja Kalosi 250g,2,105000,210000,Store
+1092,2026-10-07,Medan,Arabica Gayo 250g,2,95000,190000,Wholesale
+1093,2026-10-08,Denpasar,Arabica Gayo 250g,2,95000,190000,Store
+1094,2026-10-08,Bandung,Drip Bag Box,12,72000,864000,Online
+1095,2026-10-08,Bandung,Arabica Gayo 250g,1,95000,95000,Store
+1096,2026-10-08,Makassar,Gooseneck Kettle,1,385000,385000,Store
+1097,2026-10-09,Denpasar,Cold Brew Bottle,1,38000,38000,Store
+1098,2026-10-09,Jakarta,Paper Filters,2,25000,50000,Wholesale
+1099,2026-10-09,Surabaya,Toraja Kalosi 250g,2,105000,210000,Online
+1100,2026-10-09,Jakarta,Paper Filters,1,25000,25000,Wholesale
+1101,2026-10-09,Jakarta,Gooseneck Kettle,1,385000,385000,Store
+1102,2026-10-10,Medan,Arabica Gayo 250g,2,95000,190000,Store
+1103,2026-10-11,Makassar,Drip Bag Box,1,72000,72000,Online
+1104,2026-10-11,Jakarta,Arabica Gayo 250g,12,95000,1140000,Online
+1105,2026-10-12,Surabaya,Toraja Kalosi 250g,6,105000,630000,Wholesale
+1106,2026-10-12,Denpasar,Gooseneck Kettle,1,385000,385000,Wholesale
+1107,2026-10-12,Surabaya,Toraja Kalosi 250g,1,105000,105000,Online
+1108,2026-10-13,Denpasar,Arabica Gayo 250g,1,95000,95000,Online
+1109,2026-10-13,Jakarta,Drip Bag Box,2,72000,144000,Wholesale
+1110,2026-10-14,Medan,Gooseneck Kettle,3,385000,1155000,Wholesale
+1111,2026-10-15,Surabaya,Gooseneck Kettle,6,385000,2310000,Wholesale
+1112,2026-10-15,Bandung,Toraja Kalosi 250g,12,105000,1260000,Wholesale
+1113,2026-10-15,Surabaya,Paper Filters,3,25000,75000,Online
+1114,2026-10-15,Makassar,Gooseneck Kettle,1,385000,385000,Wholesale
+1115,2026-10-15,Jakarta,Flores Bajawa 250g,2,98000,196000,Wholesale
+1116,2026-10-16,Makassar,Gooseneck Kettle,2,385000,770000,Store
+1117,2026-10-16,Jakarta,Drip Bag Box,1,72000,72000,Store
+1118,2026-10-16,Jakarta,Toraja Kalosi 250g,1,105000,105000,Store
+1119,2026-10-17,Surabaya,Flores Bajawa 250g,12,98000,1176000,Online
+1120,2026-10-17,Bandung,Arabica Gayo 250g,12,95000,1140000,Store
+1121,2026-10-17,Jakarta,Toraja Kalosi 250g,1,105000,105000,Store
+1122,2026-10-17,Bandung,Flores Bajawa 250g,2,98000,196000,Wholesale
+1123,2026-10-17,Jakarta,Gooseneck Kettle,1,385000,385000,Online
+1124,2026-10-17,Jakarta,Cold Brew Bottle,3,38000,114000,Store
+1125,2026-10-17,Denpasar,Flores Bajawa 250g,3,98000,294000,Wholesale
+1126,2026-10-18,Makassar,Gooseneck Kettle,4,385000,1540000,Wholesale
+1127,2026-10-19,Medan,Cold Brew Bottle,4,38000,152000,Online
+1128,2026-10-20,Bandung,Flores Bajawa 250g,3,98000,294000,Online
+1129,2026-10-21,Makassar,Gooseneck Kettle,4,385000,1540000,Store
+1130,2026-10-22,Bandung,Paper Filters,3,25000,75000,Wholesale
+1131,2026-10-22,Makassar,Gooseneck Kettle,2,385000,770000,Wholesale
+1132,2026-10-23,Makassar,Gooseneck Kettle,6,385000,2310000,Wholesale
+1133,2026-10-23,Bandung,Toraja Kalosi 250g,1,105000,105000,Wholesale
+1134,2026-10-23,Medan,Flores Bajawa 250g,12,98000,1176000,Wholesale
+1135,2026-10-24,Denpasar,Arabica Gayo 250g,3,95000,285000,Wholesale
+1136,2026-10-24,Medan,Toraja Kalosi 250g,2,105000,210000,Online
+1137,2026-10-25,Jakarta,Paper Filters,6,25000,150000,Wholesale
+1138,2026-10-26,Medan,Drip Bag Box,1,72000,72000,Store
+1139,2026-10-26,Bandung,Gooseneck Kettle,1,385000,385000,Wholesale
+1140,2026-10-27,Makassar,Gooseneck Kettle,1,385000,385000,Store
+1141,2026-10-27,Medan,Cold Brew Bottle,4,38000,152000,Wholesale
+1142,2026-10-28,Makassar,Flores Bajawa 250g,4,98000,392000,Wholesale
+1143,2026-10-28,Surabaya,Toraja Kalosi 250g,1,105000,105000,Store
+1144,2026-10-28,Denpasar,Paper Filters,4,25000,100000,Wholesale
+1145,2026-10-28,Medan,Toraja Kalosi 250g,1,105000,105000,Store
+1146,2026-10-28,Makassar,Paper Filters,1,25000,25000,Store
+1147,2026-10-28,Medan,Flores Bajawa 250g,3,98000,294000,Store
+1148,2026-10-29,Bandung,Cold Brew Bottle,4,38000,152000,Store
+1149,2026-10-29,Surabaya,Arabica Gayo 250g,6,95000,570000,Store
+1150,2026-10-29,Surabaya,Arabica Gayo 250g,4,95000,380000,Store
+1151,2026-10-29,Jakarta,Toraja Kalosi 250g,6,105000,630000,Wholesale
+1152,2026-10-30,Surabaya,Arabica Gayo 250g,1,95000,95000,Store
+1153,2026-10-31,Denpasar,Toraja Kalosi 250g,3,105000,315000,Store
+1154,2026-10-31,Medan,Arabica Gayo 250g,3,95000,285000,Store
+1155,2026-10-31,Medan,Cold Brew Bottle,1,38000,38000,Wholesale
+1156,2026-11-01,Bandung,Cold Brew Bottle,2,38000,76000,Store
+1157,2026-11-01,Surabaya,Flores Bajawa 250g,2,98000,196000,Online
+1158,2026-11-01,Jakarta,Flores Bajawa 250g,4,98000,392000,Online
+1159,2026-11-02,Surabaya,Paper Filters,1,25000,25000,Store
+1160,2026-11-02,Denpasar,Flores Bajawa 250g,1,98000,98000,Online
+1161,2026-11-02,Jakarta,Flores Bajawa 250g,6,98000,588000,Store
+1162,2026-11-03,Surabaya,Arabica Gayo 250g,1,95000,95000,Wholesale
+1163,2026-11-03,Medan,Toraja Kalosi 250g,1,105000,105000,Wholesale
+1164,2026-11-03,Medan,Flores Bajawa 250g,1,98000,98000,Online
+1165,2026-11-03,Denpasar,Gooseneck Kettle,4,385000,1540000,Wholesale
+1166,2026-11-03,Makassar,Toraja Kalosi 250g,3,105000,315000,Store
+1167,2026-11-03,Makassar,Cold Brew Bottle,3,38000,114000,Store
+1168,2026-11-04,Bandung,Cold Brew Bottle,1,38000,38000,Online
+1169,2026-11-04,Surabaya,Cold Brew Bottle,2,38000,76000,Store
+1170,2026-11-05,Surabaya,Paper Filters,4,25000,100000,Store
+1171,2026-11-05,Denpasar,Paper Filters,1,25000,25000,Wholesale
+1172,2026-11-06,Bandung,Cold Brew Bottle,1,38000,38000,Online
+1173,2026-11-06,Denpasar,Toraja Kalosi 250g,2,105000,210000,Online
+1174,2026-11-06,Medan,Cold Brew Bottle,6,38000,228000,Online
+1175,2026-11-06,Bandung,Drip Bag Box,1,72000,72000,Store
+1176,2026-11-06,Surabaya,Drip Bag Box,1,72000,72000,Store
+1177,2026-11-06,Makassar,Gooseneck Kettle,3,385000,1155000,Store
+1178,2026-11-07,Bandung,Cold Brew Bottle,2,38000,76000,Store
+1179,2026-11-07,Medan,Flores Bajawa 250g,2,98000,196000,Store
+1180,2026-11-07,Makassar,Drip Bag Box,12,72000,864000,Wholesale
+1181,2026-11-07,Jakarta,Drip Bag Box,3,72000,216000,Store
+1182,2026-11-08,Medan,Toraja Kalosi 250g,2,105000,210000,Store
+1183,2026-11-08,Bandung,Flores Bajawa 250g,4,98000,392000,Online
+1184,2026-11-08,Denpasar,Cold Brew Bottle,3,38000,114000,Store
+1185,2026-11-09,Medan,Arabica Gayo 250g,1,95000,95000,Store
+1186,2026-11-09,Bandung,Toraja Kalosi 250g,4,105000,420000,Online
+1187,2026-11-09,Makassar,Drip Bag Box,12,72000,864000,Wholesale
+1188,2026-11-09,Jakarta,Paper Filters,4,25000,100000,Wholesale
+1189,2026-11-09,Bandung,Gooseneck Kettle,1,385000,385000,Wholesale
+1190,2026-11-09,Bandung,Arabica Gayo 250g,3,95000,285000,Wholesale
+1191,2026-11-09,Makassar,Flores Bajawa 250g,2,98000,196000,Online
+1192,2026-11-10,Denpasar,Arabica Gayo 250g,1,95000,95000,Online
+1193,2026-11-11,Jakarta,Cold Brew Bottle,1,38000,38000,Online
+1194,2026-11-11,Surabaya,Drip Bag Box,2,72000,144000,Store
+1195,2026-11-11,Medan,Paper Filters,4,25000,100000,Wholesale
+1196,2026-11-11,Medan,Toraja Kalosi 250g,2,105000,210000,Wholesale
+1197,2026-11-11,Bandung,Paper Filters,2,25000,50000,Store
+1198,2026-11-11,Surabaya,Paper Filters,3,25000,75000,Online
+1199,2026-11-11,Bandung,Paper Filters,2,25000,50000,Store
+1200,2026-11-12,Medan,Arabica Gayo 250g,3,95000,285000,Store
+1201,2026-11-12,Surabaya,Paper Filters,2,25000,50000,Wholesale
+1202,2026-11-12,Medan,Gooseneck Kettle,2,385000,770000,Online
+1203,2026-11-12,Bandung,Flores Bajawa 250g,4,98000,392000,Store
+1204,2026-11-12,Jakarta,Toraja Kalosi 250g,1,105000,105000,Wholesale
+1205,2026-11-12,Medan,Cold Brew Bottle,3,38000,114000,Store
+1206,2026-11-13,Bandung,Paper Filters,1,25000,25000,Store
+1207,2026-11-14,Bandung,Arabica Gayo 250g,1,95000,95000,Store
+1208,2026-11-14,Medan,Arabica Gayo 250g,3,95000,285000,Store
+1209,2026-11-15,Jakarta,Paper Filters,6,25000,150000,Online
+1210,2026-11-15,Makassar,Toraja Kalosi 250g,2,105000,210000,Wholesale
+1211,2026-11-15,Makassar,Paper Filters,2,25000,50000,Wholesale
+1212,2026-11-15,Medan,Cold Brew Bottle,4,38000,152000,Online
+1213,2026-11-15,Jakarta,Arabica Gayo 250g,1,95000,95000,Store
+1214,2026-11-15,Denpasar,Cold Brew Bottle,12,38000,456000,Online
+1215,2026-11-15,Medan,Cold Brew Bottle,2,38000,76000,Online
+1216,2026-11-15,Surabaya,Arabica Gayo 250g,3,95000,285000,Wholesale
+1217,2026-11-15,Makassar,Cold Brew Bottle,1,38000,38000,Store
+1218,2026-11-15,Makassar,Arabica Gayo 250g,3,95000,285000,Store
+1219,2026-11-15,Jakarta,Arabica Gayo 250g,2,95000,190000,Online
+1220,2026-11-15,Denpasar,Flores Bajawa 250g,1,98000,98000,Store
+1221,2026-11-16,Jakarta,Flores Bajawa 250g,1,98000,98000,Store
+1222,2026-11-16,Surabaya,Paper Filters,3,25000,75000,Store
+1223,2026-11-17,Makassar,Arabica Gayo 250g,3,95000,285000,Online
+1224,2026-11-17,Medan,Arabica Gayo 250g,4,95000,380000,Wholesale
+1225,2026-11-17,Surabaya,Cold Brew Bottle,12,38000,456000,Store
+1226,2026-11-17,Bandung,Gooseneck Kettle,2,385000,770000,Online
+1227,2026-11-17,Makassar,Gooseneck Kettle,6,385000,2310000,Online
+1228,2026-11-17,Medan,Drip Bag Box,1,72000,72000,Store
+1229,2026-11-17,Denpasar,Gooseneck Kettle,4,385000,1540000,Online
+1230,2026-11-17,Medan,Cold Brew Bottle,4,38000,152000,Online
+1231,2026-11-18,Denpasar,Paper Filters,1,25000,25000,Store
+1232,2026-11-18,Jakarta,Toraja Kalosi 250g,12,105000,1260000,Store
+1233,2026-11-18,Medan,Drip Bag Box,1,72000,72000,Store
+1234,2026-11-18,Bandung,Paper Filters,12,25000,300000,Online
+1235,2026-11-19,Bandung,Cold Brew Bottle,2,38000,76000,Wholesale
+1236,2026-11-20,Jakarta,Drip Bag Box,4,72000,288000,Store
+1237,2026-11-20,Surabaya,Flores Bajawa 250g,1,98000,98000,Store
+1238,2026-11-20,Bandung,Paper Filters,1,25000,25000,Online
+1239,2026-11-20,Denpasar,Toraja Kalosi 250g,1,105000,105000,Online
+1240,2026-11-20,Bandung,Flores Bajawa 250g,1,98000,98000,Wholesale
